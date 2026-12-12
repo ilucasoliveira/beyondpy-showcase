@@ -39,9 +39,9 @@ flowchart TB
 | Part | What it does |
 |---|---|
 | **Pages** | FastAPI routes render Jinja2 templates. Every page works without JavaScript for reading; JavaScript adds the editor, the grader and small interactions. |
-| **Content** | 81 modules live as files: `module.yaml`, lessons in Markdown, one folder per exercise (task, tests, solution, mutants) and the review cards. They are read from disk and cached by file modification time, so editing a lesson needs no deploy step besides the file itself. |
+| **Content** | 89 modules live as files: `module.yaml`, lessons in Markdown, one folder per exercise (task, tests, solution, mutants) and the review cards. They are read from disk and cached by file modification time, so editing a lesson needs no deploy step besides the file itself. |
 | **Grader** | One Python file, `runner.py`. In the browser it runs inside Pyodide; in CI it runs under `pytest`. SQL has a twin in JavaScript with the same rules. |
-| **Simulators** | Small, pure-Python versions of tools that cannot run in a browser: Docker and Docker Compose, Git (with a PowerShell subset), a Redis server, `psycopg`, `alembic` and PyJWT. Django and Celery are real, installed in the browser as wheels built for it. |
+| **Simulators** | Small, pure-Python versions of tools that cannot run in a browser: Docker and Docker Compose, Git (with a PowerShell subset), a Redis server, Kafka, `kubectl` and its cluster, `psycopg`, `alembic` and PyJWT. Django, Celery, `boto3` and `moto` (which answers as AWS) are real, installed in the browser as wheels. |
 | **Services** | Progress, spaced review, streak, achievements, notes, preferences and data export. Each request sees only the rows of its own account (see [Engineering](engineering.md#data-isolation-per-account)). |
 | **Database** | PostgreSQL 17 with SQLAlchemy 2 and Alembic migrations. It stores accounts, attempts, lesson views, review states and logs, notes and notifications. Never the content. |
 

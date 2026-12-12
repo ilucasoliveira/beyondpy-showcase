@@ -8,12 +8,12 @@
 <p align="center">
   <strong>Learn Python by doing, then go beyond it.</strong><br>
   Short lessons, exercises graded in the browser and spaced review,<br>
-  from your first <code>print</code> to SQL, FastAPI, Docker, Git, Django and the Claude API.
+  from your first <code>print</code> to SQL, FastAPI, Docker, Kafka, Kubernetes and AWS.
 </p>
 
 <p align="center">
   <a href="https://beyondpy.com"><img src="https://img.shields.io/badge/live-beyondpy.com-0F766E" alt="Live at beyondpy.com"></a>
-  <img src="https://img.shields.io/badge/status-invite--only%20beta-F59E0B" alt="Status: invite-only beta">
+  <img src="https://img.shields.io/badge/sign--up-open-F59E0B" alt="Sign-up: open to everyone">
   <img src="https://img.shields.io/badge/python-3.12%20%7C%203.14%20(Pyodide)-3776AB?logo=python&logoColor=white" alt="Python 3.12 and 3.14">
   <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL 17">
@@ -52,14 +52,14 @@ Most people who start learning to code stop at one of two moments: when they **b
 
 | | |
 |---|---:|
-| Subjects | **10** |
-| Modules | **81** |
-| Lessons | **504** |
-| Graded exercises | **1,033** |
-| Mutants (wrong answers the tests must reject) | **2,814** |
-| Spaced-review cards | **1,601** |
-| Automated tests | **about 7,000** |
-| Integrated tracks (projects across subjects) | **5**, with 3 more on the way |
+| Subjects | **13** |
+| Modules | **89** |
+| Lessons | **554** |
+| Graded exercises | **1,134** |
+| Mutants (wrong answers the tests must reject) | **4,220** |
+| Spaced-review cards | **1,754** |
+| Automated tests | **more than 16,000** |
+| Integrated tracks (projects across subjects) | **7**, with 1 more on the way |
 
 ## What's inside
 
@@ -75,10 +75,13 @@ Most people who start learning to code stop at one of two moments: when they **b
 | Celery | 3 | Tasks, broker and worker, retries, idempotency and scheduling |
 | Claude API | 3 | The first call, tools and structured output, costs and evaluations |
 | Authentication | 1 | How a JWT works, from the inside |
+| Kafka | 3 | Topics, partitions, consumer groups, delivery guarantees and idempotent consumers |
+| Kubernetes | 3 | Manifests, Deployments, Services, configuration, probes and a full project |
+| AWS | 2 | IAM, least privilege, costs and S3 with `boto3` (more on the way) |
 
 Every lesson follows the same [12-block structure](docs/pedagogy.md#the-12-blocks), so you always know
-where you are. The site is bilingual: Portuguese is the source language, and the interface and 48
-modules are already in English.
+where you are. The site is bilingual: Portuguese is the source language, and the interface and 84
+of the 89 modules are in English.
 
 ## See it in action
 
@@ -197,7 +200,7 @@ products with no order item, the feedback names the missing rows, and `LEFT JOIN
 **Everything runs in the browser.** Exercises never run on the server. The browser runs real engines
 compiled to WebAssembly, each in a Web Worker: [Pyodide](https://pyodide.org) (CPython 3.14) for
 Python and [PGlite](https://pglite.dev) (PostgreSQL 18) for SQL. Tools that cannot exist in a browser,
-such as `docker`, `git`, a Redis server, `alembic` and a JWT library, are simulated in pure Python, so
+such as `docker`, `git`, `kubectl`, a Redis or Kafka server, `alembic` and a JWT library, are simulated in pure Python, so
 the student types the same commands as on a real machine.
 
 **One grader, two places.** The same grader file runs in the browser and in `pytest`. Each exercise has
@@ -206,7 +209,8 @@ every exercise: the solution passes, the starter code fails and every mutant fai
 
 **Parity checks.** A simulator is only useful if it behaves like the real thing. A separate workflow
 runs the same cases on both sides and compares them: Pyodide against CPython, PGlite against
-PostgreSQL, the Docker simulator against Docker Engine, the Git simulator against Git.
+PostgreSQL, the Docker simulator against Docker Engine, the Kubernetes recording against a real `kind`
+cluster.
 
 More detail:
 
@@ -230,13 +234,12 @@ More detail:
 
 ## Status
 
-BeyondPy is **live at [beyondpy.com](https://beyondpy.com)** as an invite-only beta since November
-2026. The catalog is open to everyone; lessons and exercises need an account.
+BeyondPy is **live at [beyondpy.com](https://beyondpy.com)** since November 2026, with sign-up open
+to everyone since December. The catalog is public; lessons and exercises need a free account.
 
 ## Support the project
 
-BeyondPy is built and maintained by one developer. If you want to help it grow, open to everyone,
-you can [sponsor it on GitHub](https://github.com/sponsors/ilucasoliveira).
+BeyondPy is built and maintained by one developer. If you want to help it grow, you can [sponsor it on GitHub](https://github.com/sponsors/ilucasoliveira).
 
 For partnerships, investment or job opportunities:
 

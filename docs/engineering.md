@@ -36,11 +36,11 @@ are for (below).
 **Problem.** An exercise with weak tests accepts wrong answers, and the student learns the wrong thing.
 
 **Solution: mutants.** Every exercise ships with typical wrong answers (an off-by-one, a missing edge
-case, a hard-coded output). On every push, CI checks, for each of the 1,033 exercises, that:
+case, a hard-coded output). On every push, CI checks, for each of the 1,134 exercises, that:
 
 1. the reference solution passes;
 2. the starter code fails;
-3. every mutant fails (2,814 in total).
+3. every mutant fails (4,220 in total).
 
 If a mutant passes, the build fails and the tests get stronger before anyone sees the exercise. A
 sample exercise is in [`snippets/`](../snippets/).
@@ -56,10 +56,11 @@ same cases on both sides and compares the results:
 | SQL | PostgreSQL 17 against PGlite |
 | Docker | The simulator against Docker Engine, in parallel shards |
 | Git | The simulator against real Git, recorded as fixtures |
+| Kubernetes | A real `kind` cluster against the recording the simulator is tested with |
 
-## About 7,000 tests, with a CI that picks what to run
+## More than 16,000 tests, with a CI that picks what to run
 
-The full suite takes about 20 minutes, and GitHub Actions minutes are a budget. A small script reads
+The full suite is long, and GitHub Actions minutes are a budget. A small script reads
 the files changed in a push and selects only the test groups they can affect: a change to one
 module's content runs that module's exercises; a change to the grader runs everything. The parity
 workflows run only when the simulator or the grader they cover changes.
