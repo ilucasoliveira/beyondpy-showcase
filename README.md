@@ -21,10 +21,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/home-dark.png">
-    <img src="images/home-light.png" alt="The home page: where you left off, the next lesson and your subjects" width="900">
-  </picture>
+  <img src="images/home-light.png" alt="The home page: where you left off, the next lesson and your subjects" width="900">
 </p>
 
 > **About this repository.** BeyondPy is a live product, and its source code is private. This
@@ -90,20 +87,14 @@ passes all 7 tests, while BeePy celebrates in the corner. A failed run gets no r
 purpose: no sad faces. Everything runs in the browser, with Python in WebAssembly.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/solve-exercise-dark.gif">
-    <img src="images/solve-exercise-light.gif" alt="Solving a Python exercise: grade > 6 fails the test for grade 6, the feedback says to check the sign, and grade >= 6 passes all 7 tests while BeePy, the mascot, celebrates in the corner" width="900">
-  </picture>
+  <img src="images/solve-exercise-light.gif" alt="Solving a Python exercise: grade > 6 fails the test for grade 6, the feedback says to check the sign, and grade >= 6 passes all 7 tests while BeePy, the mascot, celebrates in the corner" width="900">
 </p>
 
 A SQL exercise works the same way, on a real PostgreSQL inside the browser: a plain `JOIN` drops the
 products with no order item, the feedback names the missing rows, and `LEFT JOIN` brings them back.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/solve-sql-dark.gif">
-    <img src="images/solve-sql-light.gif" alt="Solving a SQL exercise: a query with JOIN returns no rows, the feedback says 3 rows are missing, and LEFT JOIN returns Mate tea, Carrot cake and Meat pie while BeePy celebrates in the corner" width="900">
-  </picture>
+  <img src="images/solve-sql-light.gif" alt="Solving a SQL exercise: a query with JOIN returns no rows, the feedback says 3 rows are missing, and LEFT JOIN returns Mate tea, Carrot cake and Meat pie while BeePy celebrates in the corner" width="900">
 </p>
 
 ## Screenshots
@@ -111,85 +102,52 @@ products with no order item, the feedback names the missing rows, and `LEFT JOIN
 <table>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/landing-dark.png">
-        <img src="images/landing-light.png" alt="The landing page with BeePy, the mascot, and the ten subjects">
-      </picture>
+      <img src="images/landing-light.png" alt="The landing page with BeePy, the mascot, and the thirteen subjects">
       <p align="center"><sub>The landing page</sub></p>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/lesson-dark.png">
-        <img src="images/lesson-light.png" alt="A lesson with its five steps on the left">
-      </picture>
+      <img src="images/lesson-light.png" alt="A lesson with its five steps on the left">
       <p align="center"><sub>A lesson, step by step</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/exercise-python-dark.png">
-        <img src="images/exercise-python-light.png" alt="A Python exercise with all 7 tests passed">
-      </picture>
+      <img src="images/exercise-python-light.png" alt="A Python exercise with all 7 tests passed">
       <p align="center"><sub>Python, graded in the browser by Pyodide</sub></p>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/exercise-sql-dark.png">
-        <img src="images/exercise-sql-light.png" alt="A SQL exercise with its tables and the passing result">
-      </picture>
+      <img src="images/exercise-sql-light.png" alt="A SQL exercise with its tables and the passing result">
       <p align="center"><sub>SQL, run on a real PostgreSQL inside the browser</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/exercise-git-dark.png">
-        <img src="images/exercise-git-light.png" alt="A Git exercise: amend a commit message, with 4 tests passed">
-      </picture>
+      <img src="images/exercise-git-light.png" alt="A Git exercise: amend a commit message, with 4 tests passed">
       <p align="center"><sub>Git commands, on a simulated Git (module in Portuguese)</sub></p>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/reviews-dark.png">
-        <img src="images/reviews-light.png" alt="The reviews page with the suggested review and the next concepts">
-      </picture>
+      <img src="images/reviews-light.png" alt="The reviews page with the suggested review and the next concepts">
       <p align="center"><sub>Spaced review, one lesson at a time</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/streak-dark.png">
-        <img src="images/streak-light.png" alt="The streak page: a 24-day flame, protection hearts and the month calendar">
-      </picture>
+      <img src="images/streak-light.png" alt="The streak page: a 12-day flame, protection hearts and the month calendar">
       <p align="center"><sub>The streak, with hearts instead of punishment</sub></p>
     </td>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/beepy-chat-dark.png">
-        <img src="images/beepy-chat-light.png" alt="BeePy's chat open on the home page, with quick questions">
-      </picture>
+      <img src="images/beepy-chat-light.png" alt="BeePy's chat open on the home page, with quick questions">
       <p align="center"><sub>BeePy, the mascot, helps on every page</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/subject-dark.png">
-        <img src="images/subject-light.png" alt="The Python subject page with levels and the current module">
-      </picture>
+      <img src="images/subject-light.png" alt="The Python subject page with levels and the current module">
       <p align="center"><sub>A subject, by level</sub></p>
     </td>
     <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/phone-lesson-dark.png">
-        <img src="images/phone-lesson-light.png" alt="A lesson on a phone" width="45%">
-      </picture>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="images/phone-home-dark.png">
-        <img src="images/phone-home-light.png" alt="The home page on a phone" width="45%">
-      </picture>
+      <img src="images/phone-lesson-light.png" alt="A lesson on a phone" width="45%">
+      <img src="images/phone-home-light.png" alt="The home page on a phone" width="45%">
       <p align="center"><sub>On a phone</sub></p>
     </td>
   </tr>
