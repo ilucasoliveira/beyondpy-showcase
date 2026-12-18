@@ -50,11 +50,11 @@ Most people who start learning to code stop at one of two moments: when they **b
 | | |
 |---|---:|
 | Subjects | **13** |
-| Modules | **89** |
-| Lessons | **554** |
-| Graded exercises | **1,134** |
+| Modules | **90** |
+| Lessons | **561** |
+| Graded exercises | **1,148** |
 | Mutants (wrong answers the tests must reject) | **4,220** |
-| Spaced-review cards | **1,754** |
+| Spaced-review cards | **1,775** |
 | Automated tests | **more than 16,000** |
 | Integrated tracks (projects across subjects) | **7**, with 1 more on the way |
 
@@ -77,8 +77,8 @@ Most people who start learning to code stop at one of two moments: when they **b
 | AWS | 2 | IAM, least privilege, costs and S3 with `boto3` (more on the way) |
 
 Every lesson follows the same [12-block structure](docs/pedagogy.md#the-12-blocks), so you always know
-where you are. The site is bilingual: Portuguese is the source language, and the interface and 84
-of the 89 modules are in English.
+where you are. The site is bilingual: Portuguese is the source language, and the interface and most
+modules are in English.
 
 ## See it in action
 

@@ -36,7 +36,7 @@ are for (below).
 **Problem.** An exercise with weak tests accepts wrong answers, and the student learns the wrong thing.
 
 **Solution: mutants.** Every exercise ships with typical wrong answers (an off-by-one, a missing edge
-case, a hard-coded output). On every push, CI checks, for each of the 1,134 exercises, that:
+case, a hard-coded output). On every push, CI checks, for each of the 1,148 exercises, that:
 
 1. the reference solution passes;
 2. the starter code fails;
